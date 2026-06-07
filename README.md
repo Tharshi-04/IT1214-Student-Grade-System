@@ -1,4 +1,5 @@
 # IT1214-Student-Grade-System
+
 ## Description
 This is a Java console-based application developed to manage student academic records digitally.
 The system allows teachers to add student details, view all students, search students by ID,
